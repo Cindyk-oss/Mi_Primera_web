@@ -1,0 +1,112 @@
+/* Importamos tipografía de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+  /* Paleta de colores */
+  --color-primario: hsl(231, 88%, 16%);   /* Azul */
+  --color-secundario: #1e40af; /* Azul oscuro */
+  --color-fondo: #f3f4f6;      /* Gris claro */
+  --color-blanco: #ffffff;
+  --color-texto: #111827;      /* Gris oscuro */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.9;
+}
+
+header {
+  background: var(--color-primario);
+  color: var(--color-blanco);
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-weight: 600;
+}
+
+header p {
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  color: var(--color-blanco);
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--color-secundario);
+}
+
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* ===== Article ===== */
+article {
+  background: var(--color-blanco);
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+/* ===== Sección de tarjetas ===== */
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.tarjet {
+  background: var(--color-blanco);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjet h3 {
+  color: var(--color-primario);
+  margin-bottom: 0.5rem;
+}
+
+.tarjet:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  background: var(--color-primario);
+  color: var(--color-blanco);
+  border-radius: 10px 10px 0 0;
+}
+p{
+ 
+    color: #1900ff;
+    align-items: center;
+    font-size: 20px;
+}
